@@ -1,4 +1,13 @@
-# esxi67-ne1000-nicwatch
+<p align="center">
+  <img src="screenshots/banner.png" alt="nicwatch for ESXi 6.7: Un-wedges a hung Intel I219-LM NIC without anyone at the box." width="100%">
+</p>
+
+<p align="center">
+  <img alt="ESXi 6.7" src="https://img.shields.io/badge/ESXi-6.7-607078?logo=vmware&logoColor=white">
+  <img alt="POSIX sh" src="https://img.shields.io/badge/POSIX-sh-4EAA25">
+  <img alt="Intel I219-LM" src="https://img.shields.io/badge/Intel-I219%E2%80%93LM-0071C5">
+  <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-8957e5"></a>
+</p>
 
 A small watchdog for ESXi 6.7 hosts whose onboard **Intel I219-LM** (driver
 `ne1000`) gets stuck after a network cable is unplugged and plugged back in:
